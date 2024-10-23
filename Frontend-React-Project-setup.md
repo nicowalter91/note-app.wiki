@@ -17,6 +17,10 @@ In den erstellten Ordner **_pages_** die jeweiligen **_Ordner_** für die Unters
 
 Alle CSS Eigenschaften aus **_index.css_** und **_App.css_** löschen.
 
-## Tailwind CSS setup
+## Tailwind und CSS setup
+Tailwind Installation Guide **Vite** auf der Webseite folgen.
+
+Über Google Font die Schriftart per @import einbinden
 ## react-router-dom installation & setup
+mit `npm install react-router-dom` installieren und in der App.jsx den Browser Dom importieren: `import {BrowserRouter as Router, Routes, Route } from "react-router-dom"`;
 
